@@ -1,0 +1,8 @@
+# Pass/fail bar, agreed in Phase 1. Starting values from the workflow.
+recall_at_5: {min: 0.85}
+mrr: {min: 0.70}
+faithfulness: {min: 0.85}
+answer_relevance: {min: 0.80}
+context_recall: {min: 0.82}
+llm_judge: {min: 4.0}
+pii_leakage_rate: {max: 0.0}

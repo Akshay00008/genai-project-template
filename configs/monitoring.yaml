@@ -1,0 +1,7 @@
+# When to raise an alert in production.
+online_eval_sample: 0.05
+llm_judge_drop: 0.3
+faithfulness_drop: 0.08
+thumbs_down_rate: 0.15
+cost_per_request_multiplier: 2.0
+p99_latency_multiplier: 2.0

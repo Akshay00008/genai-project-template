@@ -1,0 +1,10 @@
+# LLM and retrieval settings. Fill the <...> values in Phase 2.
+llm:
+  model: <exact-model-id>          # pin an exact version, never an alias such as "latest"
+  prompt_version: v1.0.0           # folder under prompts/
+  temperature: 0.0
+retrieval:
+  embedding_model: <embedding-model>
+  chunk_tokens: 512
+  chunk_overlap: 50
+  top_k: 5
